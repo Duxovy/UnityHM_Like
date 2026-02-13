@@ -37,12 +37,14 @@ public class CameraTargetController : MonoBehaviour
             targetInluence = normalInfluence;
         }
         currentInfluence = Mathf.Lerp(currentInfluence, targetInluence, Time.deltaTime * smoothSpeed);
-        Vector2 mousePixelPos = Mouse.current.position.ReadValue();
+
+        Vector2 mousePixelPos = Mouse.current.position.ReadValue(); // Mouse un ekranin sol altindan itibaren kac pixel uzakta oldugunu buldum
         Vector2 screenCenter = new Vector2(Screen.width / 2f, Screen.height / 2f);
-        Vector2 pixelDifference = mousePixelPos - screenCenter;
-        float cameraHeight = Camera.main.orthographicSize * 2f;
-        float pixelToUnitRatio = cameraHeight / Screen.height;
-        Vector2 worldOffset = pixelDifference * pixelToUnitRatio;
+        Vector2 pixelDifference = mousePixelPos - screenCenter; // Mouse un ekranın merkezinden kaç pixel uzakta oldugunu buldum
+        float cameraHeight = Camera.main.orthographicSize * 2f; // orthographicSize ekranin ortasindan üstüne kadar olan uzunlugu verir(metre cinsinden)
+        float pixelToUnitRatio = cameraHeight / Screen.height; // metre bölü pixel diyerek her pixel in  kac metre oldugunu buldum
+        Vector2 worldOffset = pixelDifference * pixelToUnitRatio; // mouse un ekranin ortasindan kac metre uzakta oldugunu buldum
+
         float vertExtent = cam.orthographicSize;
         float horzExtent = vertExtent * cam.aspect;
         float maxX = horzExtent * horizontalLimit;
