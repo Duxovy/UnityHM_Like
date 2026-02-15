@@ -14,13 +14,13 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         moveInput = moveRef.action.ReadValue<Vector2>();
-        cursorFollow();
+        CursorFollow();
     }
     void FixedUpdate()
     {
         rb.linearVelocity = moveInput * moveSpeed;
     }
-    void cursorFollow()
+    void CursorFollow()
     {
         Vector2 mousePixelPos = Mouse.current.position.ReadValue();
         Vector2 screenCenter = new Vector2(Screen.width / 2f, Screen.height / 2f);
