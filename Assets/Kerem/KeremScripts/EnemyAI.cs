@@ -1,27 +1,55 @@
 using UnityEngine;
-
+using UnityEngine.InputSystem;
+using UnityEngine.AI;
 public class EnemyAI : MonoBehaviour
 {
     Rigidbody2D rb;
     public enum EnemyState
     {
         NoThreat,
+        SomeSuspicion,
+        HighSuspicion,
         Attack
     }
     [Header("Settings")]
     public EnemyState currentState = EnemyState.NoThreat;
+    NavMeshAgent agent;
+    public InputActionReference crouchRef, moveRef;
     public Transform player;
+    public Rigidbody2D playerRB;
     public float detectionDistance, speed;
+    public LayerMask wall;
+    bool isPlayerCrouching, isMoving;
+    Vector2 vectorToPlayer, lastKnownLocation;
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        agent = GetComponent<NavMeshAgent>();
     }
     void Update()
     {
+        isMoving = playerRB.linearVelocity.magnitude > 1;
+        if(crouchRef.action.WasPressedThisFrame())
+        {
+            if(isPlayerCrouching == true)
+            {
+                isPlayerCrouching = false;
+            }
+            if(isPlayerCrouching == false)
+            {
+                isPlayerCrouching = true;
+            }
+        }
         switch(currentState)
         {
             case EnemyState.NoThreat:
                 NoThreatState();
+                break;
+            case EnemyState.SomeSuspicion:
+                SomeSuspicionState();
+                break;
+            case EnemyState.HighSuspicion:
+                HighSuspicionState();
                 break;
             case EnemyState.Attack:
                 AttackState();
@@ -32,31 +60,61 @@ public class EnemyAI : MonoBehaviour
     {
         rb.linearVelocity = Vector2.zero;
         float distanceToPlayer = Vector2.Distance(transform.position, player.position);
-        if(distanceToPlayer > detectionDistance) return;
+        if(distanceToPlayer > detectionDistance)
+        {
+            return;
+        }
         Vector2 lookingForward = transform.up;
-        Vector2 vectorToPlayer = (player.position - transform.position).normalized;
+        vectorToPlayer = (player.position - transform.position).normalized;
         float angle = Vector2.Angle(lookingForward, vectorToPlayer);
-        if(distanceToPlayer <= detectionDistance)
-        {
-            currentState = EnemyState.Attack;
-        }
+        RaycastHit2D hit = Physics2D.Raycast(transform.position, vectorToPlayer, distanceToPlayer, wall);
         float currentDetectionDistance = 0f;
-        if(angle <= 45f)
+        bool IsThereWall = hit.collider != null;
+        if(IsThereWall)
         {
-            currentDetectionDistance = detectionDistance;
-        }
-        else if(angle <= 90f)
-        {
-            currentDetectionDistance = detectionDistance/2f;
+            if(!isPlayerCrouching && isMoving && distanceToPlayer <= detectionDistance/4f)
+            {
+                lastKnownLocation = player.position;
+                currentState = EnemyState.HighSuspicion;
+            }
+            Debug.Log("There is a wall");
         }
         else
         {
-            currentDetectionDistance = detectionDistance/3f;
+            if(angle <= 45f)
+            {
+                currentDetectionDistance = detectionDistance;
+            }
+            else if(angle <= 90f)
+            {
+                currentDetectionDistance = detectionDistance/2f;
+            }
+            else if(isPlayerCrouching)
+            {
+                if(distanceToPlayer <= detectionDistance/4f)
+                {
+                    currentState = EnemyState.SomeSuspicion;
+                }
+            }
+            else
+            {
+                currentDetectionDistance = detectionDistance/3f;
+            }
+            if(distanceToPlayer <= currentDetectionDistance)
+            {
+                currentState = EnemyState.Attack;
+            }
         }
-        if(distanceToPlayer <= currentDetectionDistance)
-        {
-            currentState = EnemyState.Attack;
-        }
+    }
+    void SomeSuspicionState()
+    {
+        float angle = Mathf.Atan2(vectorToPlayer.y, vectorToPlayer.x) * Mathf.Rad2Deg;
+        rb.rotation = angle - 90f;
+        rb.linearVelocity = Vector2.zero;
+    }
+    void HighSuspicionState()
+    {
+        agent.SetDestination(lastKnownLocation);
     }
     void AttackState()
     {
@@ -64,9 +122,10 @@ public class EnemyAI : MonoBehaviour
         {
             currentState = EnemyState.NoThreat;
         }
-        Vector2 moveDirection = (player.position - transform.position);
-        float angle = Mathf.Atan2(moveDirection.y, moveDirection.x) * Mathf.Rad2Deg;
-        rb.rotation = angle - 90f;
-        rb.linearVelocity = moveDirection.normalized * speed;
+        agent.SetDestination(player.position);
+        // Vector2 moveDirection = (player.position - transform.position);
+        // float angle = Mathf.Atan2(moveDirection.y, moveDirection.x) * Mathf.Rad2Deg;
+        // rb.rotation = angle - 90f;
+        // rb.linearVelocity = moveDirection.normalized * speed;
     }
 }

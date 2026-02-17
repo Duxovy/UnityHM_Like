@@ -3,8 +3,9 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] float moveSpeed;
+    [SerializeField] GameObject circle;
     [Header("References")]
-    public InputActionReference moveRef;
+    public InputActionReference moveRef, crouchRef;
     Rigidbody2D rb;
     Vector2 moveInput;
     void Awake()
@@ -15,10 +16,18 @@ public class PlayerMovement : MonoBehaviour
     {
         moveInput = moveRef.action.ReadValue<Vector2>();
         CursorFollow();
+        Crouching();
     }
     void FixedUpdate()
     {
-        rb.linearVelocity = moveInput * moveSpeed;
+        if(!circle.activeSelf)
+        {
+            rb.linearVelocity = moveInput * moveSpeed / 2f;
+        }
+        else
+        {
+            rb.linearVelocity = moveInput * moveSpeed;
+        }
     }
     void CursorFollow()
     {
@@ -29,5 +38,12 @@ public class PlayerMovement : MonoBehaviour
         float pixelToUnitRatio = cameraHeight / Screen.height;
         Vector2 worldOffset = pixelDifference * pixelToUnitRatio;
         transform.rotation = Quaternion.Euler(0, 0, (Mathf.Atan2(worldOffset.y, worldOffset.x) * Mathf.Rad2Deg) - 90f);
+    }
+    void Crouching()
+    {
+        if(crouchRef.action.WasPressedThisFrame())
+        {
+            circle.SetActive(!circle.activeSelf);
+        }
     }
 }
