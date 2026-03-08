@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1615015903642021315}
   - component: {fileID: 3691001630576974936}
   - component: {fileID: 5052057195423312519}
+  - component: {fileID: 2979305996181948816}
   m_Layer: 8
   m_Name: BBatPivot
   m_TagString: Untagged
@@ -44,7 +45,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 55cb72bca017d065d85eadb32e67d384, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -94,8 +95,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Melee
   attackRef: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   rightAngle: 0
-  leftAngle: 0
-  attackTime: 0
+  leftAngle: 150
+  attackTime: 0.15
+--- !u!50 &2979305996181948816
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697854713220505698}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 3
+  m_AngularDamping: 0.5
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &5571200403781570924
 GameObject:
   m_ObjectHideFlags: 0
