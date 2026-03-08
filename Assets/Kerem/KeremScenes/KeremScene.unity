@@ -328,7 +328,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5052057195423312519, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: leftAngle
-      value: 165
+      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 5052057195423312519, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: attackTime
@@ -336,7 +336,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5052057195423312519, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: rightAngle
-      value: 15
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7716046026321321110, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1294,13 +1294,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1086400452}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: 0.7071068, w: -0.7071068}
+  m_LocalRotation: {x: 0, y: -0, z: 0.60876155, w: -0.7933533}
   m_LocalPosition: {x: 0, y: 0.24, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 868595173}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 270}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 285}
 --- !u!114 &1086400454
 MonoBehaviour:
   m_ObjectHideFlags: 0
