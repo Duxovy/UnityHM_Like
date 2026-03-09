@@ -8,10 +8,18 @@ public class Melee : MonoBehaviour
     bool attackingRight, isAttacking;
     Collider2D weaponCollider;
     Rigidbody2D rb;
+    [HideInInspector] public GameObject wielder;
     void Awake()
     {
         weaponCollider = GetComponent<Collider2D>();
         rb = GetComponent<Rigidbody2D>(); 
+    }
+    void Update()
+    {
+        if(transform.parent != null)
+        {
+            wielder = transform.root.gameObject;
+        }
     }
     public void Attacking()
     {
@@ -28,14 +36,14 @@ public class Melee : MonoBehaviour
         {
             weaponCollider.enabled = true;
         }
-        float starAngle = attackingRight ? leftAngle : rightAngle;
+        float startAngle = attackingRight ? leftAngle : rightAngle;
         float endAngle = attackingRight ? rightAngle : leftAngle;
         float timer = 0f;
         while(timer < attackTime)
         {
             timer += Time.deltaTime;
             float ratio = timer / attackTime;
-            float currentAngle = Mathf.LerpAngle(starAngle, endAngle, ratio);
+            float currentAngle = Mathf.LerpAngle(startAngle, endAngle, ratio);
             transform.localRotation = Quaternion.Euler(0, 0, currentAngle);
             yield return null;
         }
@@ -57,6 +65,7 @@ public class Melee : MonoBehaviour
         if (weaponCollider != null) 
         {
             weaponCollider.enabled = false;
+            weaponCollider.isTrigger = true;
         }
     }
     public void OnThrown()
@@ -67,17 +76,35 @@ public class Melee : MonoBehaviour
         if (weaponCollider != null) 
         {
             weaponCollider.enabled = true;
+            weaponCollider.isTrigger = false;
         }
     }
-
+    void DealDamage(GameObject hitObject)
+    {
+        if (hitObject == wielder) return;
+        if (hitObject.CompareTag("Enemy"))
+        {
+            Enemy enemyScript = hitObject.GetComponent<Enemy>();
+            if (enemyScript != null) enemyScript.Die();
+        }
+        else if (hitObject.CompareTag("Player"))
+        {
+            PlayerHealth playerHealth = hitObject.GetComponent<PlayerHealth>();
+            if (playerHealth != null) playerHealth.Die();
+        }
+    }
     void OnTriggerEnter2D(Collider2D hit)
     {
-        if(hit.CompareTag("Enemy"))
+        if (isAttacking)
         {
-            if (isAttacking || (rb != null && rb.linearVelocity.magnitude > 2f))
-            {
-                Debug.Log("Hit - Düşmana hasar verildi!");
-            }
+            DealDamage(hit.gameObject);
+        }
+    }
+    void OnCollisionEnter2D(Collision2D hit)
+    {
+        if (rb != null && rb.linearVelocity.magnitude > 2f)
+        {
+            DealDamage(hit.gameObject);
         }
     }
 }

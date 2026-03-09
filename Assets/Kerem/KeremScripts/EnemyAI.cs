@@ -26,6 +26,10 @@ public class EnemyAI : MonoBehaviour
     Vector2 vectorToPlayer, lastKnownLocation;
     float angleToPlayer, distanceToPlayer, startingAngle;
     [SerializeField] float rotationSpeed;
+    [Header("Attack Settings")]
+    public float attackRange = 1.5f;
+    public Transform weaponHolder;
+    public GameObject heldWeapon;
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -67,6 +71,17 @@ public class EnemyAI : MonoBehaviour
             case EnemyState.Attack:
                 AttackState();
                 break;
+        }
+        if (distanceToPlayer <= attackRange)
+        {
+            if (heldWeapon != null)
+            {
+                Melee meleeScript = heldWeapon.GetComponent<Melee>();
+                if (meleeScript != null)
+                {
+                    meleeScript.Attacking();
+                }
+            }
         }
     }
     void NoThreatState()
