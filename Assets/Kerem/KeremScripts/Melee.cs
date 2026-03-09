@@ -7,9 +7,11 @@ public class Melee : MonoBehaviour
     public float rightAngle, leftAngle, attackTime;
     bool attackingRight, isAttacking;
     Collider2D weaponCollider;
+    Rigidbody2D rb;
     void Awake()
     {
-        weaponCollider = GetComponent<Collider2D>();   
+        weaponCollider = GetComponent<Collider2D>();
+        rb = GetComponent<Rigidbody2D>(); 
     }
     public void Attacking()
     {
@@ -45,11 +47,37 @@ public class Melee : MonoBehaviour
         isAttacking = false;
         attackingRight = !attackingRight;
     }
+    public void ResetWeaponState()
+    {
+        StopAllCoroutines();
+        isAttacking = false;
+        attackingRight = false;
+        transform.localRotation = Quaternion.identity;
+        
+        if (weaponCollider != null) 
+        {
+            weaponCollider.enabled = false;
+        }
+    }
+    public void OnThrown()
+    {
+        StopAllCoroutines();
+        isAttacking = false;
+        
+        if (weaponCollider != null) 
+        {
+            weaponCollider.enabled = true;
+        }
+    }
+
     void OnTriggerEnter2D(Collider2D hit)
     {
         if(hit.CompareTag("Enemy"))
         {
-            Debug.Log("Hit");
+            if (isAttacking || (rb != null && rb.linearVelocity.magnitude > 2f))
+            {
+                Debug.Log("Hit - Düşmana hasar verildi!");
+            }
         }
     }
 }
