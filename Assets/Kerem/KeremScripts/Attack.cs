@@ -26,11 +26,12 @@ public class Attack : MonoBehaviour
     }
     void TakeWeapon()
     {
-        if(takeWeaponRef.action.triggered && activeWeapon == null)
+        if (takeWeaponRef.action.triggered && activeWeapon == null)
         {
             Collider2D[] tookableWeapons = Physics2D.OverlapCircleAll(transform.position, tookingDistance, tookableLayer);
-            if(tookableWeapons.Length > 0)
+            if (tookableWeapons.Length > 0)
             {
+                Debug.Log("Take Weapon");
                 Collider2D nearestWeapon = null;
                 float nearestDistance = tookingDistance + 1f;
                 foreach (Collider2D weapon in tookableWeapons)
@@ -59,7 +60,7 @@ public class Attack : MonoBehaviour
         {
             Rigidbody2D rb = activeWeapon.GetComponent<Rigidbody2D>();
             activeWeapon.transform.SetParent(null);
-            activeWeapon.layer = LayerMask.NameToLayer("tookableWeapons");
+            activeWeapon.layer = LayerMask.NameToLayer("tookableLayer");
             rb.bodyType = RigidbodyType2D.Dynamic;
             Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
             mousePos.z = 0f;
@@ -67,6 +68,10 @@ public class Attack : MonoBehaviour
             float throwPower = 25f;
             rb.AddForce(throwDirection * throwPower, ForceMode2D.Impulse);
             rb.AddTorque(-30f);
+            //if (activeWeapon != null)
+            //{
+            //    activeWeapon.GetComponent<Collider2D>().enabled = true;
+            //}
             activeWeapon = null;
         }
     }

@@ -348,6 +348,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e7d7914d895cf6a2491465373218a955, type: 3}
+--- !u!61 &212543490 stripped
+BoxCollider2D:
+  m_CorrespondingSourceObject: {fileID: 3691001630576974936, guid: e7d7914d895cf6a2491465373218a955, type: 3}
+  m_PrefabInstance: {fileID: 212543489}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &488763394
 GameObject:
   m_ObjectHideFlags: 0
@@ -1319,6 +1324,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 256
   tookingDistance: 1.6
+  weaponCollider: {fileID: 212543490}
 --- !u!1 &1402678871
 GameObject:
   m_ObjectHideFlags: 0
