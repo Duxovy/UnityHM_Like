@@ -104,6 +104,8 @@ public class Melee : MonoBehaviour
     {
         if (rb != null && rb.linearVelocity.magnitude > 2f)
         {
+            Debug.Log("Collision");
+            Debug.Log(hit.gameObject.name);
             DealDamage(hit.gameObject);
         }
     }
