@@ -72,6 +72,8 @@ public class EnemyAI : MonoBehaviour
                 AttackState();
                 break;
         }
+        weaponHolder.localRotation = Quaternion.Euler(0, 0, 285f);
+        heldWeapon.transform.localRotation = Quaternion.Euler(0, 0, 0);
         if (distanceToPlayer <= attackRange)
         {
             if (heldWeapon != null)
