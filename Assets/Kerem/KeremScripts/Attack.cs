@@ -1,5 +1,14 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+public class WeaponItem : MonoBehaviour
+{
+    public enum WeaponType
+    {
+        Melee,
+        Firearm
+    }
+    public WeaponType type;
+}
 public class Attack : MonoBehaviour
 {
     public InputActionReference takeWeaponRef, attackRef, shootRef;
@@ -8,6 +17,7 @@ public class Attack : MonoBehaviour
     GameObject activeWeapon = null;
     void Update()
     {
+        MousePos();
         if (takeWeaponRef.action.triggered)
         {
             if (activeWeapon != null)
@@ -19,19 +29,32 @@ public class Attack : MonoBehaviour
                 TakeWeapon();
             }
         }
-        MeleeAttack();
+        if (attackRef.action.triggered && activeWeapon != null)
+        {
+            WeaponItem currentWeapon = activeWeapon.GetComponent<WeaponItem>();
+            if(currentWeapon.type == WeaponItem.WeaponType.Melee)
+            {
+                MeleeAttack();
+            }
+            else if (currentWeapon.type == WeaponItem.WeaponType.Firearm)
+            {
+                ShootFirearm();
+            }
+        }
+        
     }
     void MeleeAttack()
     {
-        if(attackRef.action.triggered && activeWeapon != null)
+        Debug.Log("Attack");
+        Melee meleeOnMyHand = activeWeapon.GetComponent<Melee>();
+        if (meleeOnMyHand != null)
         {
-            Debug.Log("Attack");
-            Melee meleeOnMyHand = activeWeapon.GetComponent<Melee>();
-            if(meleeOnMyHand != null)
-            {
-                meleeOnMyHand.Attacking();
-            }
+            meleeOnMyHand.Attacking();
         }
+    }
+    void ShootFirearm()
+    {
+
     }
     void TakeWeapon()
     {
@@ -108,4 +131,5 @@ public class Attack : MonoBehaviour
         float pixelToUnitRatio = cameraHeight / Screen.height;
         Vector2 worldOffset = pixelDifference * pixelToUnitRatio;
     }
+
 }
