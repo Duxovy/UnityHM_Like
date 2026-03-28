@@ -1,19 +1,11 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-public class WeaponItem : MonoBehaviour
-{
-    public enum WeaponType
-    {
-        Melee,
-        Firearm
-    }
-    public WeaponType type;
-}
 public class Attack : MonoBehaviour
 {
-    public InputActionReference takeWeaponRef, attackRef, shootRef;
+    public InputActionReference takeWeaponRef, attackRef;
     public LayerMask tookableLayer;
     public float tookingDistance;
+    [SerializeField] float throwingTorque;
     GameObject activeWeapon = null;
     void Update()
     {
@@ -32,11 +24,11 @@ public class Attack : MonoBehaviour
         if (attackRef.action.triggered && activeWeapon != null)
         {
             WeaponItem currentWeapon = activeWeapon.GetComponent<WeaponItem>();
-            if(currentWeapon.type == WeaponItem.WeaponType.Melee)
+            if(currentWeapon.type == WeaponType.Melee)
             {
                 MeleeAttack();
             }
-            else if (currentWeapon.type == WeaponItem.WeaponType.Firearm)
+            else if (currentWeapon.type == WeaponType.Firearm)
             {
                 ShootFirearm();
             }
@@ -54,7 +46,12 @@ public class Attack : MonoBehaviour
     }
     void ShootFirearm()
     {
-
+        Debug.Log("Shoot");
+        Firearm firearmScript = activeWeapon.GetComponent<Firearm>();
+        if (firearmScript != null)
+        {
+            firearmScript.Shoot();
+        }
     }
     void TakeWeapon()
     {
@@ -85,7 +82,6 @@ public class Attack : MonoBehaviour
                 }
                 else
                 {
-                
                     activeWeapon.transform.localRotation = Quaternion.identity; 
                 }
                 activeWeapon.transform.localRotation = Quaternion.identity;
@@ -109,7 +105,7 @@ public class Attack : MonoBehaviour
             Vector2 throwDirection = (mousePos - transform.position).normalized;
             float throwPower = 25f;
             rb.AddForce(throwDirection * throwPower, ForceMode2D.Impulse);
-            rb.AddTorque(-30f);
+            rb.AddTorque(throwingTorque);
             Melee meleeScript = activeWeapon.GetComponent<Melee>();
             if (meleeScript != null)
             {
