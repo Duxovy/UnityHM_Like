@@ -72,7 +72,6 @@ public class Melee : MonoBehaviour
     {
         StopAllCoroutines();
         isAttacking = false;
-        
         if (weaponCollider != null) 
         {
             weaponCollider.enabled = true;
