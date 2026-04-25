@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 1104071522669351496}
   - component: {fileID: 4405952673196932186}
   - component: {fileID: 5999574672778304466}
-  m_Layer: 0
-  m_Name: Bullet
+  m_Layer: 9
+  m_Name: Player Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -179,3 +179,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22861e074871666c4a23ddfe0e30f700, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  lifeTime: 5

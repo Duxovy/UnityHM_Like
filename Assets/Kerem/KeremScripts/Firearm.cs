@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.Pool;
 public class Firearm : MonoBehaviour
 {
+    [SerializeField] int pistolMag;
     public Bullet bulletPrefab;
     public Transform firePoint;
     public float bulletSpeed = 20f;
@@ -38,14 +39,14 @@ public class Firearm : MonoBehaviour
     {
         Destroy(bullet.gameObject);
     }
-    void Update()
-    {
-        Shoot();
-    }
     public void Shoot()
     {
-        Bullet activeBullet = bulletPool.Get();
-        Rigidbody2D rb = activeBullet.GetComponent<Rigidbody2D>();
-        rb.linearVelocity = firePoint.up * bulletSpeed;
+        if(pistolMag > 0)
+        {
+            Bullet activeBullet = bulletPool.Get();
+            Rigidbody2D rb = activeBullet.GetComponent<Rigidbody2D>();
+            rb.linearVelocity = firePoint.up * bulletSpeed;
+        }
+        pistolMag--;
     }
 }

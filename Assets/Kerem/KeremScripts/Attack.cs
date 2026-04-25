@@ -5,7 +5,7 @@ public class Attack : MonoBehaviour
     public InputActionReference takeWeaponRef, attackRef;
     public LayerMask tookableLayer;
     public float tookingDistance;
-    [SerializeField] float throwingTorque;
+    [SerializeField] float throwingTorque, throwPower;
     GameObject activeWeapon = null;
     void Update()
     {
@@ -33,7 +33,6 @@ public class Attack : MonoBehaviour
                 ShootFirearm();
             }
         }
-        
     }
     void MeleeAttack()
     {
@@ -103,7 +102,6 @@ public class Attack : MonoBehaviour
             Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
             mousePos.z = 0f;
             Vector2 throwDirection = (mousePos - transform.position).normalized;
-            float throwPower = 25f;
             rb.AddForce(throwDirection * throwPower, ForceMode2D.Impulse);
             rb.AddTorque(throwingTorque);
             Melee meleeScript = activeWeapon.GetComponent<Melee>();
