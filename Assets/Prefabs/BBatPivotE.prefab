@@ -103,6 +103,7 @@ GameObject:
   - component: {fileID: 5413429321269463769}
   - component: {fileID: 6984668777469597212}
   - component: {fileID: 7157781229416523563}
+  - component: {fileID: 1362873020778811244}
   m_Layer: 6
   m_Name: BBatPivotE
   m_TagString: Untagged
@@ -216,3 +217,16 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1362873020778811244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8611150572200187980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a6b439e7c541702589458a619029ac5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponItem
+  type: 0

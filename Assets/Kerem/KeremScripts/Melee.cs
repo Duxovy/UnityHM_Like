@@ -20,6 +20,7 @@ public class Melee : MonoBehaviour
         {
             wielder = transform.root.gameObject;
         }
+        GunLocalTransform();
     }
     public void Attacking()
     {
@@ -72,25 +73,33 @@ public class Melee : MonoBehaviour
     {
         StopAllCoroutines();
         isAttacking = false;
-        
         if (weaponCollider != null) 
         {
             weaponCollider.enabled = true;
             weaponCollider.isTrigger = false;
         }
     }
-    void DealDamage(GameObject hitObject)
+    public void DealDamage(GameObject hitObject)
     {
-        if (hitObject == wielder) return;
+        if (hitObject == wielder)
+        {
+            return;
+        }
         if (hitObject.CompareTag("Enemy"))
         {
             Enemy enemyScript = hitObject.GetComponent<Enemy>();
-            if (enemyScript != null) enemyScript.Die();
+            if (enemyScript != null)
+            {
+                enemyScript.Die();
+            }
         }
         else if (hitObject.CompareTag("Player"))
         {
             PlayerHealth playerHealth = hitObject.GetComponent<PlayerHealth>();
-            if (playerHealth != null) playerHealth.Die();
+            if (playerHealth != null)
+            {
+                playerHealth.Die();
+            }
         }
     }
     void OnTriggerEnter2D(Collider2D hit)
@@ -107,6 +116,14 @@ public class Melee : MonoBehaviour
             Debug.Log("Collision");
             Debug.Log(hit.gameObject.name);
             DealDamage(hit.gameObject);
+        }
+    }
+    void GunLocalTransform()
+    {
+        if(gameObject.CompareTag("Pistol") && (transform.parent.name == "WeaponHolder"))
+        {
+            transform.localPosition = new Vector3(0f, 0.6f, 0f);
+            transform.localRotation = Quaternion.Euler(0f, 0f, 75f);
         }
     }
 }

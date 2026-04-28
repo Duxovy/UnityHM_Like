@@ -2,12 +2,14 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 public class Attack : MonoBehaviour
 {
-    public InputActionReference takeWeaponRef, attackRef, shootRef;
+    public InputActionReference takeWeaponRef, attackRef;
     public LayerMask tookableLayer;
     public float tookingDistance;
+    [SerializeField] float throwingTorque, throwPower;
     GameObject activeWeapon = null;
     void Update()
     {
+        MousePos();
         if (takeWeaponRef.action.triggered)
         {
             if (activeWeapon != null)
@@ -19,18 +21,35 @@ public class Attack : MonoBehaviour
                 TakeWeapon();
             }
         }
-        MeleeAttack();
+        if (attackRef.action.triggered && activeWeapon != null)
+        {
+            WeaponItem currentWeapon = activeWeapon.GetComponent<WeaponItem>();
+            if(currentWeapon.type == WeaponType.Melee)
+            {
+                MeleeAttack();
+            }
+            else if (currentWeapon.type == WeaponType.Firearm)
+            {
+                ShootFirearm();
+            }
+        }
     }
     void MeleeAttack()
     {
-        if(attackRef.action.triggered && activeWeapon != null)
+        Debug.Log("Attack");
+        Melee meleeOnMyHand = activeWeapon.GetComponent<Melee>();
+        if (meleeOnMyHand != null)
         {
-            Debug.Log("Attack");
-            Melee meleeOnMyHand = activeWeapon.GetComponent<Melee>();
-            if(meleeOnMyHand != null)
-            {
-                meleeOnMyHand.Attacking();
-            }
+            meleeOnMyHand.Attacking();
+        }
+    }
+    void ShootFirearm()
+    {
+        Debug.Log("Shoot");
+        Firearm firearmScript = activeWeapon.GetComponent<Firearm>();
+        if (firearmScript != null)
+        {
+            firearmScript.Shoot();
         }
     }
     void TakeWeapon()
@@ -62,7 +81,6 @@ public class Attack : MonoBehaviour
                 }
                 else
                 {
-                
                     activeWeapon.transform.localRotation = Quaternion.identity; 
                 }
                 activeWeapon.transform.localRotation = Quaternion.identity;
@@ -84,9 +102,8 @@ public class Attack : MonoBehaviour
             Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
             mousePos.z = 0f;
             Vector2 throwDirection = (mousePos - transform.position).normalized;
-            float throwPower = 25f;
             rb.AddForce(throwDirection * throwPower, ForceMode2D.Impulse);
-            rb.AddTorque(-30f);
+            rb.AddTorque(throwingTorque);
             Melee meleeScript = activeWeapon.GetComponent<Melee>();
             if (meleeScript != null)
             {
@@ -108,4 +125,5 @@ public class Attack : MonoBehaviour
         float pixelToUnitRatio = cameraHeight / Screen.height;
         Vector2 worldOffset = pixelDifference * pixelToUnitRatio;
     }
+
 }
