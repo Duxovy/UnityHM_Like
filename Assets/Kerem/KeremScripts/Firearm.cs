@@ -2,11 +2,13 @@ using UnityEngine;
 using UnityEngine.Pool;
 public class Firearm : MonoBehaviour
 {
-    [SerializeField] int pistolMag;
+    public int pistolMag;
     public Bullet bulletPrefab;
     public Transform firePoint;
     public float bulletSpeed = 20f;
     IObjectPool<Bullet> bulletPool;
+    [SerializeField] BulletCountUI bulletCountUI;
+    
     void Start()
     {
         bulletPool = new ObjectPool<Bullet>(
@@ -48,5 +50,6 @@ public class Firearm : MonoBehaviour
             rb.linearVelocity = firePoint.up * bulletSpeed;
         }
         pistolMag--;
+        bulletCountUI.UpdateBulletCountUI();
     }
 }

@@ -230,6 +230,7 @@ MonoBehaviour:
   bulletPrefab: {fileID: 5999574672778304466, guid: 2799e96a634729bfeaaa9b573b755369, type: 3}
   firePoint: {fileID: 905444563679345230}
   bulletSpeed: 20
+  bulletCountUI: {fileID: 0}
 --- !u!114 &9036248331494859165
 MonoBehaviour:
   m_ObjectHideFlags: 0
