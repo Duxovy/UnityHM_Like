@@ -7,7 +7,8 @@ public class Firearm : MonoBehaviour
     public Transform firePoint;
     public float bulletSpeed = 20f;
     IObjectPool<Bullet> bulletPool;
-    [SerializeField] BulletCountUI bulletCountUI;
+    public AudioSource PistolSoundSource;
+    public AudioClip PistolSoundClip;
     
     void Start()
     {
@@ -49,7 +50,7 @@ public class Firearm : MonoBehaviour
             Rigidbody2D rb = activeBullet.GetComponent<Rigidbody2D>();
             rb.linearVelocity = firePoint.up * bulletSpeed;
         }
+        PistolSoundSource.PlayOneShot(PistolSoundClip);
         pistolMag--;
-        bulletCountUI.UpdateBulletCountUI();
     }
 }

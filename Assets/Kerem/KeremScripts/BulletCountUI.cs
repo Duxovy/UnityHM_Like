@@ -3,13 +3,28 @@ using TMPro;
 public class BulletCountUI : MonoBehaviour
 {
     [SerializeField] GameObject weaponHolder;
+    [SerializeField] GameObject bulletCount;
     [SerializeField] TextMeshProUGUI bulletCountText;
-    public void UpdateBulletCountUI()
+    void Update()
     {
         Firearm firearmScript = weaponHolder.GetComponentInChildren<Firearm>();
-        if(firearmScript != null)
+        Attack attackScript = weaponHolder.GetComponent<Attack>();
+        if((attackScript.activeWeapon != null) && attackScript.activeWeapon.CompareTag("Pistol"))
         {
-            bulletCountText.text = firearmScript.pistolMag.ToString();
+            bulletCount.SetActive(true);
+            if(firearmScript.pistolMag > 0)
+            {
+                bulletCountText.text = firearmScript.pistolMag.ToString();
+            }
+            else
+            {
+                bulletCountText.text = "0";
+            }
+            Debug.Log(attackScript.activeWeapon.name);
+        }
+        else
+        {
+            bulletCount.SetActive(false);
         }
     }
 }

@@ -6,7 +6,7 @@ public class Attack : MonoBehaviour
     public LayerMask tookableLayer;
     public float tookingDistance;
     [SerializeField] float throwingTorque, throwPower;
-    GameObject activeWeapon = null;
+    public GameObject activeWeapon;
     void Update()
     {
         MousePos();
