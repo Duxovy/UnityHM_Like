@@ -2713,6 +2713,14 @@ PrefabInstance:
       propertyPath: PistolSoundSource
       value: 
       objectReference: {fileID: 1961859230}
+    - target: {fileID: 9036248331494859165, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: wielder
+      value: 
+      objectReference: {fileID: 868595172}
+    - target: {fileID: 9036248331494859165, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: attackRef
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9028,6 +9036,14 @@ PrefabInstance:
       propertyPath: PistolSoundSource
       value: 
       objectReference: {fileID: 8779578197492505061}
+    - target: {fileID: 9036248331494859165, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: wielder
+      value: 
+      objectReference: {fileID: 868595172}
+    - target: {fileID: 9036248331494859165, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: attackRef
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
