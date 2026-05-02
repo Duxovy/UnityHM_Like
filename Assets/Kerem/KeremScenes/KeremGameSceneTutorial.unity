@@ -2655,11 +2655,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1065310175151391985, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.5421934
+      value: 5.5
       objectReference: {fileID: 0}
     - target: {fileID: 1065310175151391985, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 12.050865
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 1065310175151391985, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2701,6 +2701,18 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Pistol
       objectReference: {fileID: 0}
+    - target: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: firePoint
+      value: 
+      objectReference: {fileID: 1613915473}
+    - target: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: PistolSoundClip
+      value: 
+      objectReference: {fileID: 8300000, guid: f920d2c2b3a0dce2b869a40f270b5928, type: 3}
+    - target: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: PistolSoundSource
+      value: 
+      objectReference: {fileID: 1961859230}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6602,6 +6614,11 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!4 &1613915473 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+  m_PrefabInstance: {fileID: 644217530}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1634637528
 GameObject:
   m_ObjectHideFlags: 0
@@ -8185,6 +8202,11 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!82 &1961859230 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 1055127781958971752, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+  m_PrefabInstance: {fileID: 644217530}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1965669586
 GameObject:
   m_ObjectHideFlags: 0
