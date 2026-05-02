@@ -120,6 +120,10 @@ public class Melee : MonoBehaviour
     }
     void GunLocalTransform()
     {
+        if(gameObject.CompareTag(null))
+        {
+            return;
+        }
         if(gameObject.CompareTag("Pistol") && (transform.parent.name == "WeaponHolder"))
         {
             transform.localPosition = new Vector3(0f, 0.6f, 0f);
