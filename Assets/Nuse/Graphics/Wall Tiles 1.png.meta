@@ -1,0 +1,299 @@
+fileFormatVersion: 2
+guid: 907046b916a097748b9599122d0f8418
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6680636140462922044
+    second: Wall Tiles_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yer1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9130618b88c3a564eb266843196f68a2
+      internalID: -915907078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yerturuncu
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f847e206da58ad8448b3d31a92d8bb03
+      internalID: 1802498499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yer3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03d778854d23bc44b88eb3b76bd49869
+      internalID: -914768539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yer2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb2ec8c00a021254690f62968edfa3f2
+      internalID: 171562601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yer4
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb32130a8e1f8bd4797509ed2bbc0ac5
+      internalID: 302975450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 808d8e8024375214cbdfdd422c03a7bf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":48.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Wall Tiles 1_0: 975413385
+      Wall Tiles 1_1: -825157428
+      Wall Tiles 1_2: -251466126
+      Wall Tiles_10: 1809689582
+      Wall Tiles_11: -1036738896
+      Wall Tiles_12: 795506568
+      Wall Tiles_13: -634525313
+      Wall Tiles_22: -112544194
+      Wall Tiles_24: -1880534661
+      Wall Tiles_25: 1273300593
+      Wall Tiles_26: 6763952
+      Wall Tiles_27: 580836861
+      Wall Tiles_28: -1220481816
+      Wall Tiles_3: 74064532
+      Wall Tiles_30: 2123503411
+      Wall Tiles_31: 1906806535
+      Wall Tiles_32: 1133502477
+      Wall Tiles_36: -1235838342
+      Wall Tiles_37: -1407382987
+      Wall Tiles_38: 86513480
+      Wall Tiles_39: -693273180
+      Wall Tiles_4: 1388220932
+      Wall Tiles_40: -2118860635
+      Wall Tiles_41: 805403039
+      Wall Tiles_42: 1883924080
+      Wall Tiles_43: 2264181
+      Wall Tiles_44: 1371292073
+      Wall Tiles_49: 2069804755
+      Wall Tiles_5: -2065075344
+      Wall Tiles_6: 1459162815
+      Wall Tiles_7: -304887416
+      Wall Tiles_9: -1047688519
+      duva: 1413343070
+      duvar1: -1560853164
+      duvar2: -1962971231
+      "d\xFC": 1433660145
+      "d\xFCz": 623368332
+      "d\xFCz1": -353689042
+      "d\xFCz2": 665799441
+      "d\xFCz3": 2051579593
+      "d\xFCz4": 302450560
+      "d\xFCz5": -2093669528
+      "d\xFCz6": 1023042434
+      ikikosecubuk: -1832247118
+      ikikosecubuk2: 1590804509
+      kodeliduva2: -495551680
+      kose: 131040960
+      kose1: -469688128
+      kose2: 931256383
+      kose3: 604683849
+      kosecubu2: 6680636140462922044
+      kosecubuk1: -489475345
+      kosecubuk3: -1238199637
+      kosecubuk4: -1349806132
+      koseliduva1: 419033981
+      koseliduva3: 993002735
+      koseliduva4: 350409513
+      koseliuzunduvba: 1933433498
+      minikkose: 1637265455
+      topuzl2: -306697615
+      topuzlu1: 919311121
+      uzunduvar1: -636123193
+      yer1: -915907078
+      yer2: 171562601
+      yer3: -914768539
+      yer4: 302975450
+      yerturuncu: 1802498499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
