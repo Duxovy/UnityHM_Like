@@ -137,11 +137,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Attack
   takeWeaponRef: {fileID: 7842222454090601678, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   attackRef: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  shootRef: {fileID: 0}
   tookableLayer:
     serializedVersion: 2
     m_Bits: 256
   tookingDistance: 1.6
+  throwingTorque: 0
+  throwPower: 0
 --- !u!1 &966735000043670098
 GameObject:
   m_ObjectHideFlags: 0

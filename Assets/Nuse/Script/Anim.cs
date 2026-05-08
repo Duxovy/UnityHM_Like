@@ -10,6 +10,7 @@ public class Animator_Script : MonoBehaviour
     public Transform weaponholder;
     public InputActionReference attackref;
     public InputActionReference takeref;
+    public Animation BatAnim;
 
     private float border = 0.1f;
 
@@ -60,6 +61,10 @@ public class Animator_Script : MonoBehaviour
             anim.SetBool("ispickup",false);
         }
 
+    }
+    private void BatPivot()
+    {
+        
     }
 
 }
