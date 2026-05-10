@@ -7,6 +7,8 @@ public class Animator_Script : MonoBehaviour
 {
     private Rigidbody2D rb;
     private Animator anim;
+    private int maxfirecount = 6;
+    private int currentfirecount=0;
     public Transform weaponholder;
     public InputActionReference attackref;
     public InputActionReference takeref;
@@ -41,25 +43,41 @@ public class Animator_Script : MonoBehaviour
     private void CheckandAnim()
 
     {
-        Melee script = weaponholder.GetComponentInChildren<Melee>();
+        WeaponItem currentweapon = weaponholder.GetComponentInChildren<WeaponItem>();
 
-        if (script !=null)
+        if (currentweapon !=null)
         {
-            anim.SetBool("ispickup",true);
-            if(attackref.action.WasPressedThisFrame())  
-            anim.SetTrigger("Attack");
+            if(currentweapon.type == WeaponType.Melee){
+               anim.SetBool("ispickup",true);
+               if(attackref.action.WasPressedThisFrame())  
+                anim.SetTrigger("Attack");
+            }
+            else if (currentweapon.type == WeaponType.Firearm)
+            {
+                anim.SetBool("pickgun",true);
+                if(currentfirecount <= maxfirecount){
+                if(attackref.action.WasPressedThisFrame()) {
+                anim.SetTrigger("Attack");
+                currentfirecount++;
+                }
+                else Debug.Log("No bullets!");
+                }
+            }
         }
         else
         {
             anim.SetBool("ispickup",false);
+            anim.SetBool("pickgun",false);
         }
        
 
         if (Input.GetMouseButtonDown(1))
         {
             anim.SetBool("ispickup",false);
+            anim.SetBool("pickgun",false);
         }
 
     }
+    
 
 }
