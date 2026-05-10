@@ -7,8 +7,8 @@ public class Animator_Script : MonoBehaviour
 {
     private Rigidbody2D rb;
     private Animator anim;
-    private int maxfirecount = 6;
-    private int currentfirecount=0;
+    public Firearm firearm;
+
     public Transform weaponholder;
     public InputActionReference attackref;
     public InputActionReference takeref;
@@ -54,13 +54,16 @@ public class Animator_Script : MonoBehaviour
             }
             else if (currentweapon.type == WeaponType.Firearm)
             {
+                int bulletcount = firearm.pistolMag; 
                 anim.SetBool("pickgun",true);
-                if(currentfirecount <= maxfirecount){
+                if(bulletcount>0){
                 if(attackref.action.WasPressedThisFrame()) {
                 anim.SetTrigger("Attack");
-                currentfirecount++;
                 }
-                else Debug.Log("No bullets!");
+                }
+                else
+                {
+                    Debug.Log("No bullets!");
                 }
             }
         }

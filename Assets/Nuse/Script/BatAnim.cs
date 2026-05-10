@@ -6,43 +6,40 @@ public class Batanim : MonoBehaviour
     private Transform currentChildTransform;
     private SpriteRenderer currentRenderer;
     private bool isPicked;
+    private bool pickedgun;
     public Animator playerAnim;
     
-    // Aynı objeyi defalarca bulmamak için kontrol değişkeni
     private GameObject lastCheckedChild;
 
-    private void Awake() {
     
-}
 
     private void Update() {
         if (playerAnim == null) return;
 
         isPicked = playerAnim.GetBool("ispickup");
+        pickedgun = playerAnim.GetBool("pickgun");
 
-        // 1. EĞER ÇOCUK VARSA VE YENİ BİR OBJE GELMİŞSE (Sopa ele alınmışsa)
         if (transform.childCount > 0)
         {
             GameObject currentChild = transform.GetChild(0).gameObject;
 
-            // Performans: Sadece çocuk değiştiğinde bileşenleri al
             if (currentChild != lastCheckedChild)
             {
-                SetupChildReferences(currentChild);
+                SetupChildRef(currentChild);
             }
 
         }
             ChangeState();
     }
 
-    private void SetupChildReferences(GameObject child)
+    private void SetupChildRef(GameObject child)
     {
         lastCheckedChild = child;
         currentRenderer = child.GetComponentInChildren<SpriteRenderer>();
         if (currentRenderer != null)
         {
             currentChildTransform = currentRenderer.transform;
-            orginScale = currentChildTransform.localScale; // Gerçek orijinal boyutu bir kez kaydet
+            orginScale = currentChildTransform.localScale;
         }
     }
 
@@ -50,15 +47,13 @@ public class Batanim : MonoBehaviour
     {
         if (currentRenderer == null || currentChildTransform == null) return;
 
-        if (isPicked)
+        if (isPicked || pickedgun)
         {
-            // Görseli kapat ve sadece ÇOCUĞUN scale'ini değiştir
             currentRenderer.enabled = false;
             currentChildTransform.localScale = new Vector3(orginScale.x, 0.66f, orginScale.z);
         }
         else
         {
-            // Görseli aç ve eski haline dön
             currentRenderer.enabled = true;
             currentChildTransform.localScale = orginScale;
         }
