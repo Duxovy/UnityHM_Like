@@ -310,7 +310,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: efedd1f6b2e7f024fa967ee1340dc2bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BatAnim
-  playerAnim: {fileID: 1976994460}
+  playerAnim: {fileID: 0}
 --- !u!212 &71012498
 SpriteRenderer:
   serializedVersion: 2
@@ -404,9 +404,7 @@ Transform:
   m_LocalPosition: {x: 2.04991, y: 13.11536, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 612890234}
-  - {fileID: 1608681131}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &77113337
@@ -761,6 +759,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.41
+      objectReference: {fileID: 0}
+    - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.99127895
+      objectReference: {fileID: 0}
+    - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.13178058
+      objectReference: {fileID: 0}
+    - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 15.145
+      objectReference: {fileID: 0}
     - target: {fileID: 1065310175151391985, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.34
@@ -818,9 +844,17 @@ PrefabInstance:
       value: Pistol
       objectReference: {fileID: 0}
     - target: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: pistolMag
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: bulletCountUI
       value: 
       objectReference: {fileID: 801291424}
+    - target: {fileID: 5119699157260449641, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6628414004274166170, guid: 8f5048b49aea262449899073e94535cf, type: 3}
     - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_Size.x
       value: 1.6618252
@@ -828,6 +862,18 @@ PrefabInstance:
     - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_Offset.x
       value: 0.023368508
+      objectReference: {fileID: 0}
+    - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 2.4444444
+      objectReference: {fileID: 0}
+    - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.5555556
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036248331494859165, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: attackRef
+      value: 
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1322,11 +1368,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponItem
   type: 0
---- !u!4 &612890234 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
-  m_PrefabInstance: {fileID: 796683195}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &630251981
 GameObject:
   m_ObjectHideFlags: 0
@@ -1754,7 +1795,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 71012500}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalScale.x
@@ -1770,11 +1811,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.95009
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.1153603
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6048,9 +6089,17 @@ PrefabInstance:
       value: Pistol
       objectReference: {fileID: 0}
     - target: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: pistolMag
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: bulletCountUI
       value: 
       objectReference: {fileID: 801291424}
+    - target: {fileID: 5119699157260449641, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6628414004274166170, guid: 8f5048b49aea262449899073e94535cf, type: 3}
     - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_Size.x
       value: 1.6610186
@@ -6058,6 +6107,18 @@ PrefabInstance:
     - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_Offset.x
       value: 0.028216094
+      objectReference: {fileID: 0}
+    - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 2.4444444
+      objectReference: {fileID: 0}
+    - target: {fileID: 5912107718843049369, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.5555556
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036248331494859165, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+      propertyPath: attackRef
+      value: 
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6743,11 +6804,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponItem
   type: 0
---- !u!4 &1608681131 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
-  m_PrefabInstance: {fileID: 1851253495}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1624184669 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8611150572200187980, guid: 904002844cf1cba3896f8526498b3824, type: 3}
@@ -9056,15 +9112,15 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 71012500}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -7.04991
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.8846397
+      value: 17
       objectReference: {fileID: 0}
     - target: {fileID: 1615015903642021315, guid: e7d7914d895cf6a2491465373218a955, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10371,6 +10427,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1463762945234658534, guid: a921bc2225154e342898a7600cc0af24, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1514727250}
+    - targetCorrespondingSourceObject: {fileID: 450717887036657571, guid: a921bc2225154e342898a7600cc0af24, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6166459225165243940}
     - targetCorrespondingSourceObject: {fileID: 966735000043670098, guid: a921bc2225154e342898a7600cc0af24, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1017698366}
@@ -10386,6 +10445,19 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 450717887036657571, guid: a921bc2225154e342898a7600cc0af24, type: 3}
   m_PrefabInstance: {fileID: 6166459225165243936}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6166459225165243940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6166459225165243937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efedd1f6b2e7f024fa967ee1340dc2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Batanim
+  playerAnim: {fileID: 1976994460}
 --- !u!1001 &6716096278204748341
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10491,6 +10563,8 @@ SceneRoots:
   - {fileID: 71012500}
   - {fileID: 1543477640}
   - {fileID: 6166459225165243936}
+  - {fileID: 796683195}
+  - {fileID: 1851253495}
   - {fileID: 207978311}
   - {fileID: 1471581607}
   - {fileID: 801291425}
