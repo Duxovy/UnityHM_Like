@@ -95,8 +95,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Melee
   attackRef: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   rightAngle: 0
-  leftAngle: 150
+  leftAngle: 179.9
   attackTime: 0.15
+  wielder: {fileID: 0}
 --- !u!50 &2979305996181948816
 Rigidbody2D:
   serializedVersion: 5

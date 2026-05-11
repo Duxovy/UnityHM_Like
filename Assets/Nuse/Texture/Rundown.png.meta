@@ -1,0 +1,375 @@
+fileFormatVersion: 2
+guid: d60ba8807e14aa24cab90a2d9c70b3c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8478761891072001834
+    second: Rundown_0
+  - first:
+      213: 4445902085427157683
+    second: Rundown_1
+  - first:
+      213: 5676471496658268489
+    second: Rundown_2
+  - first:
+      213: 6730150715836377252
+    second: Rundown_3
+  - first:
+      213: -6946364650642004410
+    second: Rundown_4
+  - first:
+      213: 5517261969781782085
+    second: Rundown_5
+  - first:
+      213: 6870804123702977876
+    second: Rundown_6
+  - first:
+      213: -7670976792993910637
+    second: Rundown_7
+  - first:
+      213: -726292724668485626
+    second: Rundown_8
+  - first:
+      213: 7951358248490939309
+    second: Rundown_9
+  - first:
+      213: -460795551967125755
+    second: Rundown_10
+  - first:
+      213: -3439357731170111720
+    second: Rundown_11
+  - first:
+      213: -2357592112999129848
+    second: Rundown_12
+  - first:
+      213: -8883062449462544430
+    second: Rundown_13
+  - first:
+      213: -9028098436868796
+    second: Rundown_14
+  - first:
+      213: -2124898844836405812
+    second: Rundown_15
+  - first:
+      213: -5525653721277163488
+    second: Rundown_16
+  - first:
+      213: 4858724835549951056
+    second: Rundown_17
+  - first:
+      213: 6913801061732857871
+    second: Rundown_18
+  - first:
+      213: -1892068580998778016
+    second: Rundown_19
+  - first:
+      213: -3949371698503190880
+    second: Rundown_20
+  - first:
+      213: 4207536519311781758
+    second: Rundown_21
+  - first:
+      213: -9191217113518455196
+    second: Rundown_22
+  - first:
+      213: -8211604480575661323
+    second: Rundown_23
+  - first:
+      213: 127422698209203808
+    second: Rundown_24
+  - first:
+      213: 2954581523634358367
+    second: Rundown_25
+  - first:
+      213: -3299507949896757532
+    second: Rundown_26
+  - first:
+      213: 4192537541507702125
+    second: Rundown_27
+  - first:
+      213: -5262621054835617041
+    second: Rundown_28
+  - first:
+      213: 3260951027392942225
+    second: Rundown_29
+  - first:
+      213: 2631810488436668192
+    second: Rundown_30
+  - first:
+      213: -4354243208441538356
+    second: Rundown_31
+  - first:
+      213: 7756737255550317760
+    second: Rundown_32
+  - first:
+      213: -4794141129295569812
+    second: Rundown_33
+  - first:
+      213: 4028802308769071975
+    second: Rundown_34
+  - first:
+      213: -179653272284991518
+    second: Rundown_35
+  - first:
+      213: -3316024151931155954
+    second: Rundown_36
+  - first:
+      213: 817519028982282280
+    second: Rundown_37
+  - first:
+      213: -6024411923754025039
+    second: Rundown_38
+  - first:
+      213: 3400940362310947226
+    second: Rundown_39
+  - first:
+      213: -7569439142177017170
+    second: Rundown_40
+  - first:
+      213: -6752928270017945425
+    second: Rundown_41
+  - first:
+      213: 7126601863871043667
+    second: Rundown_42
+  - first:
+      213: -6836689088996566514
+    second: Rundown_43
+  - first:
+      213: 6135038945084199316
+    second: Rundown_44
+  - first:
+      213: 5100959020354288510
+    second: Rundown_45
+  - first:
+      213: -4062899257869660992
+    second: Rundown_46
+  - first:
+      213: 144989584233115891
+    second: Rundown_47
+  - first:
+      213: 828787404238888566
+    second: Rundown_48
+  - first:
+      213: -3680717170702452154
+    second: Rundown_49
+  - first:
+      213: 1986376079829548587
+    second: Rundown_50
+  - first:
+      213: -8402940977698679512
+    second: Rundown_51
+  - first:
+      213: -4304099230674661816
+    second: Rundown_52
+  - first:
+      213: -613938503170569651
+    second: Rundown_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 482
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rundown_1
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 1280
+        height: 1280
+      alignment: 9
+      pivot: {x: 0.53, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3badd0c246403bd30800000000000000
+      internalID: 4445902085427157683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rundown_2
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 1280
+        height: 1280
+      alignment: 9
+      pivot: {x: 0.53, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94132ff30c0e6ce40800000000000000
+      internalID: 5676471496658268489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rundown_3
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 1280
+        height: 1280
+      alignment: 9
+      pivot: {x: 0.53, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8a44e0b6c466d50800000000000000
+      internalID: 6730150715836377252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rundown_4
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 0
+        width: 1280
+        height: 1280
+      alignment: 9
+      pivot: {x: 0.53, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6462726572e899f90800000000000000
+      internalID: -6946364650642004410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cc97cf7696806714885456081a6d32dc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1280.0,"y":1280.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5299999713897705,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Rundown_0: 8478761891072001834
+      Rundown_1: 4445902085427157683
+      Rundown_2: 5676471496658268489
+      Rundown_3: 6730150715836377252
+      Rundown_4: -6946364650642004410
+      Rundown_5: 5517261969781782085
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
