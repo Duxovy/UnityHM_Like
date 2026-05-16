@@ -44,6 +44,10 @@ public class Firearm : MonoBehaviour
     }
     public void Shoot()
     {
+        if(pistolMag <= 0)
+        {
+            return;
+        }
         if(pistolMag > 0)
         {
             Bullet activeBullet = bulletPool.Get();
