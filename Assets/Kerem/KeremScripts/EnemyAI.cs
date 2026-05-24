@@ -49,7 +49,7 @@ public class EnemyAI : MonoBehaviour
             {
                 bIsPlayerCrouching = false;
             }
-            if(bIsPlayerCrouching == false)
+            else
             {
                 bIsPlayerCrouching = true;
             }

@@ -238,6 +238,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71b5ebd7a08241d75adeb4b65e1a2aff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorScript
-  rotationSpeed: 10
-  edgeAngles: 10
-  closingSpeed: 10
+  rotationSpeed: 135
+  edgeAngles: 30
+  closingSpeed: 15

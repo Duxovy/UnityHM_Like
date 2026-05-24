@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class DoorScript : MonoBehaviour
 {
-    [SerializeField] float rotationSpeed = 10f;
-    [SerializeField] float edgeAngles = 10f;
-    [SerializeField] float closingSpeed = 10f;
+    [SerializeField] float rotationSpeed;
+    [SerializeField] float edgeAngles;
+    [SerializeField] float closingSpeed;
     Rigidbody2D rb;
     void Start()
     {
@@ -13,9 +13,11 @@ public class DoorScript : MonoBehaviour
     void Update()
     {
         float currentAngle = transform.localEulerAngles.z;
-        if(currentAngle < edgeAngles && currentAngle > -edgeAngles && Mathf.Abs(rb.angularVelocity) < closingSpeed)
+        Debug.Log(Mathf.Abs(rb.angularVelocity));
+        if(currentAngle <= edgeAngles && currentAngle >= -edgeAngles && Mathf.Abs(rb.angularVelocity) <= closingSpeed)
         {
-            transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.identity, Time.deltaTime * rotationSpeed);
+            rb.angularVelocity = 0f;
+            transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.Euler(0, 0, 0), Time.deltaTime * rotationSpeed);
         }
     }
 }
