@@ -246,7 +246,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   detectionDistance: 14
-  speed: 4
+  speed: 6
   SuspicionTime: 5
   lookingAroundTime: 2
   lookingAroundSpeed: 4
