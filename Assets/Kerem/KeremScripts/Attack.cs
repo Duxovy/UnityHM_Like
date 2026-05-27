@@ -6,7 +6,8 @@ public class Attack : MonoBehaviour
     public LayerMask tookableLayer;
     public float tookingDistance;
     [SerializeField] float throwingTorque, throwPower;
-    GameObject activeWeapon = null;
+    public GameObject activeWeapon;
+    SpriteRenderer[] spriteRenderers;
     void Update()
     {
         MousePos();
@@ -90,9 +91,19 @@ public class Attack : MonoBehaviour
                 activeWeapon.GetComponent<Rigidbody2D>().angularVelocity = 0f;
             }
         }
+        SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>();
+        foreach (SpriteRenderer renderer in renderers)
+        {
+            renderer.enabled = false;
+        }
     }
     void ThrowWeapon()
     {
+        SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>();
+        foreach (SpriteRenderer renderer in renderers)
+        {
+            renderer.enabled = true;
+        }
         if(takeWeaponRef.action.triggered && activeWeapon != null)
         {
             Rigidbody2D rb = activeWeapon.GetComponent<Rigidbody2D>();
