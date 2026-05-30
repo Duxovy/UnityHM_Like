@@ -50,7 +50,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 256
   tookingDistance: 1.6
-  throwingTorque: 500
+  throwingTorque: 400
   throwPower: 20
   activeWeapon: {fileID: 0}
 --- !u!1 &966735000043670098

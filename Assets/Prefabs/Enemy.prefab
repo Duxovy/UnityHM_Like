@@ -246,11 +246,11 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   detectionDistance: 14
-  speed: 6
+  speed: 8
   SuspicionTime: 5
   lookingAroundTime: 2
   lookingAroundSpeed: 4
-  rotationSpeed: 0.8
+  rotationSpeed: 1
   attackRange: 1.5
   weaponHolder: {fileID: 1717458417278298256}
   heldWeapon: {fileID: 1840222662571887463}
