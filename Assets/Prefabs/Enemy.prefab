@@ -114,7 +114,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3569951199727397768, guid: 685bdfae90339d34ab52a5ea2d8754eb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -246,11 +246,11 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   detectionDistance: 14
-  speed: 6
+  speed: 8
   SuspicionTime: 5
   lookingAroundTime: 2
   lookingAroundSpeed: 4
-  rotationSpeed: 0.8
+  rotationSpeed: 1
   attackRange: 1.5
   weaponHolder: {fileID: 1717458417278298256}
   heldWeapon: {fileID: 1840222662571887463}
@@ -423,7 +423,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3569951199727397768, guid: 685bdfae90339d34ab52a5ea2d8754eb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -445,7 +445,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 998699028115525774, guid: 904002844cf1cba3896f8526498b3824, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3336606234643933073, guid: 904002844cf1cba3896f8526498b3824, type: 3}
       propertyPath: m_LocalPosition.x
