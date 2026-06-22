@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3691001630576974936}
   - component: {fileID: 5052057195423312519}
   - component: {fileID: 2979305996181948816}
+  - component: {fileID: 9059123522203306042}
   m_Layer: 8
   m_Name: BBatPivot
   m_TagString: Untagged
@@ -125,6 +126,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &9059123522203306042
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697854713220505698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a6b439e7c541702589458a619029ac5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponItem
+  type: 0
 --- !u!1 &5571200403781570924
 GameObject:
   m_ObjectHideFlags: 0
@@ -281,7 +295,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3484287900037411390, guid: 67c0e621bf8d49c019b39daddee06475, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
