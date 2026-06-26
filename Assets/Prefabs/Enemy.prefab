@@ -251,7 +251,7 @@ MonoBehaviour:
   lookingAroundTime: 2
   lookingAroundSpeed: 4
   rotationSpeed: 1
-  attackRange: 2.16
+  attackRange: 2.15
   weaponHolder: {fileID: 1717458417278298256}
   heldWeapon: {fileID: 1840222662571887463}
 --- !u!195 &4038354810067987020
