@@ -246,12 +246,12 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   detectionDistance: 14
-  speed: 8
+  speed: 12
   SuspicionTime: 5
   lookingAroundTime: 2
   lookingAroundSpeed: 4
   rotationSpeed: 1
-  attackRange: 1.5
+  attackRange: 2.16
   weaponHolder: {fileID: 1717458417278298256}
   heldWeapon: {fileID: 1840222662571887463}
 --- !u!195 &4038354810067987020
@@ -423,7 +423,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3569951199727397768, guid: 685bdfae90339d34ab52a5ea2d8754eb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
