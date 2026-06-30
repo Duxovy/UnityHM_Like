@@ -3689,11 +3689,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 955051978936818449, guid: ace06b2233f91f645b5b807cfda19b24, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.07999992
+      value: -0.62
       objectReference: {fileID: 0}
     - target: {fileID: 955051978936818449, guid: ace06b2233f91f645b5b807cfda19b24, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 16.66
+      value: 20.73
       objectReference: {fileID: 0}
     - target: {fileID: 955051978936818449, guid: ace06b2233f91f645b5b807cfda19b24, type: 3}
       propertyPath: m_LocalPosition.z

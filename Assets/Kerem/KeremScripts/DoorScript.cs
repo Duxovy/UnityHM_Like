@@ -13,7 +13,6 @@ public class DoorScript : MonoBehaviour
     void Update()
     {
         float currentAngle = transform.localEulerAngles.z;
-        Debug.Log(Mathf.Abs(rb.angularVelocity));
         if(currentAngle <= edgeAngles && currentAngle >= -edgeAngles && Mathf.Abs(rb.angularVelocity) <= closingSpeed)
         {
             rb.angularVelocity = 0f;
