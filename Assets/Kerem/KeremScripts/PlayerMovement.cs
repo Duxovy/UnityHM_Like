@@ -14,6 +14,10 @@ public class PlayerMovement : MonoBehaviour
     }
     void Update()
     {
+        if(Time.timeScale == 0f)
+        {
+            return;
+        }
         moveInput = moveRef.action.ReadValue<Vector2>();
         CursorFollow();
         Crouching();
