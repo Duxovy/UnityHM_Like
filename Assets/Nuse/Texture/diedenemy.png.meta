@@ -1,43 +1,19 @@
 fileFormatVersion: 2
-guid: b962f67d5787721499594d3bd520526f
+guid: 941fd7ffbad603c4b8b18c1428fcbda4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1989620847796421800
-    second: enemylegs_0
+      213: -761698209858465722
+    second: diedenemy_0
   - first:
-      213: 451408377583941290
-    second: enemylegs_1
+      213: -8315213092992944514
+    second: diedenemy_1
   - first:
-      213: 7558877371245309636
-    second: enemylegs_2
+      213: 566609355311075927
+    second: diedenemy_2
   - first:
-      213: -1731857608993080442
-    second: enemylegs_3
-  - first:
-      213: -4558107156206994750
-    second: enemylegs_4
-  - first:
-      213: -1214828273185646612
-    second: enemylegs_5
-  - first:
-      213: 4704934697332223239
-    second: enemylegs_6
-  - first:
-      213: -7821466673795942710
-    second: enemylegs_7
-  - first:
-      213: -6220862540634018385
-    second: enemylegs_8
-  - first:
-      213: 2795535445383722019
-    second: enemylegs_9
-  - first:
-      213: 8989004793522535075
-    second: enemylegs_10
-  - first:
-      213: 4169087892413816848
-    second: enemylegs_11
+      213: -2640309342892891668
+    second: diedenemy_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -84,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 38
+  spritePixelsToUnits: 20.5
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -133,155 +109,111 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: enemylegs_0
+      name: diedenemy_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 64
         height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.67, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8a40e9e9e9d8c9b10800000000000000
-      internalID: 1989620847796421800
+      spriteID: 640d5578387ed65f0800000000000000
+      internalID: -761698209858465722
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemylegs_1
+      name: diedenemy_1
       rect:
         serializedVersion: 2
         x: 64
         y: 0
         width: 64
         height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.67, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aa6b68a1789b34600800000000000000
-      internalID: 451408377583941290
+      spriteID: e767a707fbd6a9c80800000000000000
+      internalID: -8315213092992944514
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemylegs_2
+      name: diedenemy_2
       rect:
         serializedVersion: 2
         x: 128
         y: 0
         width: 64
         height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.67, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4cea0d5abe686e860800000000000000
-      internalID: 7558877371245309636
+      spriteID: 752dab5e4300dd700800000000000000
+      internalID: 566609355311075927
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemylegs_3
+      name: diedenemy_3
       rect:
         serializedVersion: 2
         x: 192
         y: 0
         width: 64
         height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.67, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 68bf86e2ea437f7e0800000000000000
-      internalID: -1731857608993080442
+      spriteID: ce169bf34acbb5bd0800000000000000
+      internalID: -2640309342892891668
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemylegs_4
+      name: diedenemy_4
       rect:
         serializedVersion: 2
         x: 256
         y: 0
         width: 64
         height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2cabd1af0b95eb0c0800000000000000
-      internalID: -4558107156206994750
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemylegs_5
-      rect:
-        serializedVersion: 2
-        x: 320
-        y: 0
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce71ba93f10142fe0800000000000000
-      internalID: -1214828273185646612
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ()
-      rect:
-        serializedVersion: 2
-        x: 168
-        y: 0
-        width: 31
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.67, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6cb689cddb1e6404c9dcbe78b2808695
-      internalID: 810386980
+      spriteID: f2e6e357063c68742ac5ad85730fcfd8
+      internalID: -1334479242
       vertices: []
       indices: 
       edges: []
@@ -290,7 +222,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 7cc5f844547338d439e658eac9b3ec42
+    spriteID: 3555bf60d67289946a2fe62e5a4ff79b
     internalID: 0
     vertices: []
     indices: 
@@ -300,15 +232,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.6700000166893005,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      (): 810386980
-      enemylegs_0: 1989620847796421800
-      enemylegs_1: 451408377583941290
-      enemylegs_2: 7558877371245309636
-      enemylegs_3: -1731857608993080442
-      enemylegs_4: -4558107156206994750
-      enemylegs_5: -1214828273185646612
+      diedenemy_0: -761698209858465722
+      diedenemy_1: -8315213092992944514
+      diedenemy_2: 566609355311075927
+      diedenemy_3: -2640309342892891668
+      diedenemy_4: -1334479242
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
