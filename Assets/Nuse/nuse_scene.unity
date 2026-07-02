@@ -761,11 +761,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.15
+      value: -2.46
       objectReference: {fileID: 0}
     - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.41
+      value: 1.365
       objectReference: {fileID: 0}
     - target: {fileID: 905444563679345230, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -8831,6 +8831,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 955051978936818449, guid: ace06b2233f91f645b5b807cfda19b24, type: 3}
   m_PrefabInstance: {fileID: 673384671}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1819063853 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1658580236154301991, guid: d7b6489cb10b1c43aa08a08330be100d, type: 3}
+  m_PrefabInstance: {fileID: 207978311}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5036db75e7efe66399760f170be8e83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Firearm
 --- !u!1 &1828730047
 GameObject:
   m_ObjectHideFlags: 0
@@ -10336,6 +10347,10 @@ PrefabInstance:
       propertyPath: BatAnim
       value: 
       objectReference: {fileID: 71012499}
+    - target: {fileID: 6919581095712019841, guid: a921bc2225154e342898a7600cc0af24, type: 3}
+      propertyPath: firearm
+      value: 
+      objectReference: {fileID: 1819063853}
     - target: {fileID: 7664803776255037843, guid: a921bc2225154e342898a7600cc0af24, type: 3}
       propertyPath: throwPower
       value: 25
