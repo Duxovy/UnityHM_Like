@@ -52,19 +52,32 @@ public class Animator_Script : MonoBehaviour
                if(attackref.action.WasPressedThisFrame())  
                 anim.SetTrigger("Attack");
             }
+            
             else if (currentweapon.type == WeaponType.Firearm)
             {
-                int bulletcount = firearm.pistolMag; 
                 anim.SetBool("pickgun",true);
-                if(bulletcount>0){
-                if(attackref.action.WasPressedThisFrame()) {
-                anim.SetTrigger("Attack");
-                }
-                }
-                else
+
+                Firearm currentFirearm = currentweapon.GetComponent<Firearm>();
+
+                if (currentFirearm != null)
+            {
+                int bulletcount = currentFirearm.pistolMag; 
+
+                if (bulletcount >= 1)
                 {
-                    Debug.Log("No bullets!");
+                    if (attackref.action.WasPressedThisFrame())
+                    {
+                        anim.SetTrigger("Attack");
+                    }
                 }
+                else 
+                {
+                    if (attackref.action.WasPressedThisFrame())
+                    {
+                        Debug.Log("No bullets!");
+                    }
+                }
+            }
             }
         }
         else
