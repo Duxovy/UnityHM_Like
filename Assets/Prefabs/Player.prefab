@@ -184,7 +184,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 3
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1906942699, guid: 070fe4efe347c4340a5a11128172a52a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -298,7 +298,7 @@ PolygonCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1463762945234658534}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -381,8 +381,9 @@ EdgeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: 0.7908201, y: -0.23084705}
-  - {x: 0.7633009, y: 0.19173375}
+  - {x: 0.57591623, y: -0.19012731}
+  - {x: 0.708712, y: -0.1822542}
+  - {x: 0.71014, y: 0.16932176}
   - {x: 0.5153455, y: 0.27578238}
   - {x: 0.24346128, y: 0.27664247}
   - {x: 0.24013682, y: 0.5128974}
@@ -391,13 +392,13 @@ EdgeCollider2D:
   - {x: -0.23622058, y: 0.5049528}
   - {x: -0.23817998, y: 0.2743925}
   - {x: -0.5263059, y: 0.27265733}
-  - {x: -0.76628846, y: 0.19890346}
-  - {x: -0.7641143, y: -0.20429683}
+  - {x: -0.7588796, y: 0.18452133}
+  - {x: -0.7568226, y: -0.11376101}
   - {x: -0.48797214, y: -0.2050647}
   - {x: -0.16298509, y: -0.42192048}
   - {x: 0.16918658, y: -0.42361993}
   - {x: 0.49215972, y: -0.24021095}
-  - {x: 0.7909847, y: -0.2305494}
+  - {x: 0.5761642, y: -0.19033562}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0

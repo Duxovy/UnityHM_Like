@@ -6,22 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-
-    path: Assets/Kerem/KeremScenes/KeremScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
-    path: Assets/Kerem/KeremScenes/MainMenu.unity
-    guid: 35c61370d26b822929604ff405e1e8bd
-  - enabled: 1
-    path: Assets/Kerem/KeremScenes/StealthLevel.unity
-    guid: 940991cd5a8407c37ab90243890e51d9
-  - enabled: 1
-    path: Assets/Kerem/KeremScenes/FirstFight.unity
-    guid: db9b0f2fc2ea1f4f8840b21dd3d512e9
-  - enabled: 1
-    path: Assets/Kerem/KeremScenes/AdvancedBaseballBatFight.unity
-    guid: 646be36e41500c60a9abbe5e1baca0c6
-
     path: Assets/Kerem/KeremScenes/MainMenu.unity
     guid: 35c61370d26b822929604ff405e1e8bd
   - enabled: 1
@@ -81,7 +65,5 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Kerem/KeremScenes/CutScenes/Outro3.unity
     guid: 3e704eb7cac5daf42ad098e3dde2b556
-
-  m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
