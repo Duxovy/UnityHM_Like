@@ -6,6 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+
     path: Assets/Kerem/KeremScenes/KeremScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
@@ -20,6 +21,67 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Kerem/KeremScenes/AdvancedBaseballBatFight.unity
     guid: 646be36e41500c60a9abbe5e1baca0c6
+
+    path: Assets/Kerem/KeremScenes/MainMenu.unity
+    guid: 35c61370d26b822929604ff405e1e8bd
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/Intro1.unity
+    guid: bea05defc63fe64428eea50804e2adff
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/Intro2.unity
+    guid: 8b35c7ca0d680b14aabab5b9d520ffc1
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/Intro3.unity
+    guid: 1d17c1928bb52d54aa1992d62b9a4d0e
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/StealthLevel.unity
+    guid: 940991cd5a8407c37ab90243890e51d9
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/StealthLevelOutro.unity
+    guid: 5046579e172985c42a8a962fb018ee73
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/FirstFightIntro.unity
+    guid: 9aa0499e26f3d1f4eb37d2e82360678f
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/FirstFight.unity
+    guid: db9b0f2fc2ea1f4f8840b21dd3d512e9
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/FirstFightOutro.unity
+    guid: 58c2134a0c631234193b28981c87f834
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/AdvancedFightIntro.unity
+    guid: 75a99187fb970d140a9e2ea4217b28ed
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/AdvancedFight.unity
+    guid: 646be36e41500c60a9abbe5e1baca0c6
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/AdvancedFightOutro.unity
+    guid: eea62368b59f94b4aadfaf9c173b3e76
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/FirstShotIntro.unity
+    guid: 2e3968aa82799f24b9fb625752ca0375
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/FirstShoot.unity
+    guid: df1ebf1340aa5c28eb8a23e4bcc8e324
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/FirstShotOutro.unity
+    guid: eda3fcbffa1d43a4c84da85154210e97
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/FinalLevelIntro.unity
+    guid: a1e40541295f3f84983d4f6e9f532147
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/FinalLevel.unity
+    guid: f65544199b3280730a513143fb560f9d
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/Outro1.unity
+    guid: 4d0742a23d7fe854f9a0abe342410a83
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/Outro2.unity
+    guid: 0252eba84fc44a2419675cac9204bc3d
+  - enabled: 1
+    path: Assets/Kerem/KeremScenes/CutScenes/Outro3.unity
+    guid: 3e704eb7cac5daf42ad098e3dde2b556
+
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -37,7 +37,6 @@ public class Attack : MonoBehaviour
     }
     void MeleeAttack()
     {
-        Debug.Log("Attack");
         Melee meleeOnMyHand = activeWeapon.GetComponent<Melee>();
         if (meleeOnMyHand != null)
         {
@@ -60,7 +59,6 @@ public class Attack : MonoBehaviour
             Collider2D[] tookableWeapons = Physics2D.OverlapCircleAll(transform.position, tookingDistance, tookableLayer);
             if (tookableWeapons.Length > 0)
             {
-                Debug.Log("Take Weapon");
                 Collider2D nearestWeapon = null;
                 float nearestDistance = tookingDistance + 1f;
                 foreach (Collider2D weapon in tookableWeapons)
