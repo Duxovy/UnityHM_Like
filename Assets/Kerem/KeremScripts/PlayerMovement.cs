@@ -12,6 +12,17 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
     }
+    void OnEnable()
+    {
+        if (moveRef != null && moveRef.action != null) moveRef.action.Enable();
+        if (crouchRef != null && crouchRef.action != null) crouchRef.action.Enable();
+    }
+
+    void OnDisable()
+    {
+        if (moveRef != null && moveRef.action != null) moveRef.action.Disable();
+        if (crouchRef != null && crouchRef.action != null) crouchRef.action.Disable();
+    }
     void Update()
     {
         if(Time.timeScale == 0f)
