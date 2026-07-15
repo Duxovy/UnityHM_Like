@@ -54,6 +54,7 @@ public class Attack : MonoBehaviour
     }
     void TakeWeapon()
     {
+        
         if (takeWeaponRef.action.triggered && activeWeapon == null)
         {
             Collider2D[] tookableWeapons = Physics2D.OverlapCircleAll(transform.position, tookingDistance, tookableLayer);

@@ -36,6 +36,13 @@ public class EnemyAI : MonoBehaviour
         agent = GetComponent<NavMeshAgent>();
         agent.updateRotation = false;
         agent.updateUpAxis = false;
+
+        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+    if (playerObj != null)
+    {
+        player = playerObj.transform;
+        playerRB = playerObj.GetComponent<Rigidbody2D>();
+    }
     }
     void Update()
     {
