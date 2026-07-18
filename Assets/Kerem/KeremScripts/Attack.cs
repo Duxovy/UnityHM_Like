@@ -8,6 +8,32 @@ public class Attack : MonoBehaviour
     [SerializeField] float throwingTorque, throwPower;
     public GameObject activeWeapon;
     SpriteRenderer[] spriteRenderers;
+    void OnEnable()
+    {
+        if (takeWeaponRef != null && takeWeaponRef.action != null)
+        {
+            takeWeaponRef.action.Enable();
+        }
+
+
+        if (attackRef != null && attackRef.action != null)
+        {
+            attackRef.action.Enable();
+        }
+
+    }
+
+    void OnDisable()
+    {
+        if (takeWeaponRef != null && takeWeaponRef.action != null)
+        {
+            takeWeaponRef.action.Disable();
+        }
+        if (attackRef != null && attackRef.action != null)
+        {
+            attackRef.action.Disable();
+        }
+    }
     void Update()
     {
         MousePos();
