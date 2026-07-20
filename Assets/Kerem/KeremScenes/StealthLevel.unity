@@ -620,8 +620,12 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7762187704960561093, guid: a921bc2225154e342898a7600cc0af24, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7762187704960561093, guid: a921bc2225154e342898a7600cc0af24, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8792142490663487685, guid: a921bc2225154e342898a7600cc0af24, type: 3}
       propertyPath: m_LocalPosition.x
