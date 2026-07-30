@@ -12,7 +12,10 @@ public class StoryManager : MonoBehaviour
             {
                 SceneManager.LoadScene(0);
             }
-            SceneManager.LoadScene(currentSceneIndex + 1);
+            else
+            {
+                SceneManager.LoadScene(currentSceneIndex + 1);
+            }
         }
     }
 }

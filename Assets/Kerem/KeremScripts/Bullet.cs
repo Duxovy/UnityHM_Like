@@ -16,7 +16,7 @@ public class Bullet : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision)
     {
         rb.linearVelocity = Vector2.zero;
-        Melee meleeScript = FindObjectOfType<Melee>();
+        Melee meleeScript = FindAnyObjectByType<Melee>();
         if (meleeScript != null)
         {
             Debug.Log("Collision");

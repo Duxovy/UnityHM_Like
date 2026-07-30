@@ -1337,7 +1337,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_TargetDisplay: 0
 --- !u!224 &244662751
 RectTransform:
@@ -1475,8 +1475,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -7087438351323051024, guid: d0528a3f8e1025440add848bc259ea07, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -838639,8 +838639,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: CONTINUE
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d1cbc61684a491416afc9fbed93f82a4, type: 2}
-  m_sharedMaterial: {fileID: -112150735344944745, guid: d1cbc61684a491416afc9fbed93f82a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 14baf0fbe8cffbd4c8ab907671a97107, type: 2}
+  m_sharedMaterial: {fileID: -2293589269653767488, guid: 14baf0fbe8cffbd4c8ab907671a97107, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -838725,6 +838725,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 276523049705266648, guid: a921bc2225154e342898a7600cc0af24, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1463762945234658534, guid: a921bc2225154e342898a7600cc0af24, type: 3}
       propertyPath: m_Name
       value: Player
@@ -843128,8 +843132,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: EXIT
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d1cbc61684a491416afc9fbed93f82a4, type: 2}
-  m_sharedMaterial: {fileID: -112150735344944745, guid: d1cbc61684a491416afc9fbed93f82a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 14baf0fbe8cffbd4c8ab907671a97107, type: 2}
+  m_sharedMaterial: {fileID: -2293589269653767488, guid: 14baf0fbe8cffbd4c8ab907671a97107, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -845560,7 +845564,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.49803922, g: 0.49803922, b: 0.49803922, a: 0.49803922}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.7882353}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -846038,8 +846042,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -7087438351323051024, guid: d0528a3f8e1025440add848bc259ea07, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4

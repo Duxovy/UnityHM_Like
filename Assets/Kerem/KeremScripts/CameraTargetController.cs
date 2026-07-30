@@ -17,6 +17,17 @@ public class CameraTargetController : MonoBehaviour
     float currentInfluence;
     Camera cam;
     float targetInluence;
+    private void OnEnable()
+    {
+        if (lookFurtherRef != null && lookFurtherRef.action != null)
+            lookFurtherRef.action.Enable();
+    }
+
+    private void OnDisable()
+    {
+        if (lookFurtherRef != null && lookFurtherRef.action != null)
+            lookFurtherRef.action.Disable();
+    }
     void Start()
     {
         currentInfluence = normalInfluence;

@@ -1,4 +1,3 @@
-using UnityEditor.Callbacks;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -15,6 +14,7 @@ public class Legs : MonoBehaviour
     void Algı()
     {
         speed = rb.linearVelocity.magnitude;
+        float currentspeed = rb.linearVelocity.magnitude;
         if(speed >= 0.1f)
         {
             leganim.SetBool("IsMove",true);
@@ -23,5 +23,6 @@ public class Legs : MonoBehaviour
         {
             leganim.SetBool("IsMove",false);
         }
+        leganim.SetFloat("speed",currentspeed);
     }
 }
