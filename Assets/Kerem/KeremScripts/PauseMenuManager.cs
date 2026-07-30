@@ -38,6 +38,7 @@ public class PauseMenuManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
+        // CleanupDuplicateEventSystems();
     }
     void Update()
     {
@@ -73,6 +74,18 @@ public class PauseMenuManager : MonoBehaviour
     {
         Application.Quit();
     }
+//     void CleanupDuplicateEventSystems()
+// {
+//     UnityEngine.EventSystems.EventSystem[] eventSystems = FindObjectsByType<UnityEngine.EventSystems.EventSystem>();
+    
+//     if (eventSystems.Length > 1)
+//     {
+//         for (int i = 1; i < eventSystems.Length; i++)
+//         {
+//             Destroy(eventSystems[i].gameObject);
+//         }
+//     }
+// }
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
 {
     EnableInput();
@@ -102,5 +115,7 @@ public class PauseMenuManager : MonoBehaviour
         {
             Debug.LogError("[PauseMenuManager] HATA:'PauseMenu' isimli obje bulunamadı.");
         }
+
+        
 }
 }
